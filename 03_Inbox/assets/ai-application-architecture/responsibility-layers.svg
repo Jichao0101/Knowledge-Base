@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="850" viewBox="0 0 900 850" role="img" aria-labelledby="title desc">
+<title id="title">AI 应用的职责层级与决定权</title><desc id="desc">上下五个模块；横向支撑单列，不表示严格逐层调用。</desc>
+<style>text {font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#182734} .bg {fill:#ffffff} .box {fill:#eff3f6;stroke:#b8c4ce} .minor {fill:#455969} .accent {fill:#e6f2f1;stroke:#79aaa3} @media(prefers-color-scheme:dark) { text {fill:#e7edf2} .bg {fill:#18212a} .box {fill:#25333e;stroke:#637482} .minor {fill:#bccbd6} .accent {fill:#23423f;stroke:#79aaa3} }</style>
+<rect class="bg" width="900" height="850"/>
+<text x="30" y="43" font-size="28" class="">AI 应用：从意图到实际效果</text>
+<text x="30" y="76" font-size="19" class="minor">逻辑职责视图；可合并实现，不等同于部署层级</text>
+<rect x="25" y="100" width="850" height="112" rx="5" class="box"/>
+<text x="47" y="131" font-size="24" class="">L1  输入与交互</text>
+<text x="47" y="164" font-size="21" class="">对话入口 / 语音入口 / 事件入口 / 插件界面</text>
+<text x="47" y="194" font-size="20" class="minor">决定如何提交和呈现；管理未提交输入与展示状态</text>
+<rect x="25" y="224" width="850" height="112" rx="5" class="accent"/>
+<text x="47" y="255" font-size="24" class="">L2  业务控制</text>
+<text x="47" y="288" font-size="21" class="">用例服务 / 领域规则 / 结果验收 / 操作协调</text>
+<text x="47" y="318" font-size="20" class="minor">决定做什么、是否允许、何为完成；管理业务任务与操作</text>
+<rect x="25" y="348" width="850" height="112" rx="5" class="box"/>
+<text x="47" y="379" font-size="24" class="">L3  执行运行时</text>
+<text x="47" y="412" font-size="21" class="">接纳调度 / 推理循环 / 上下文构造 / 取消与恢复</text>
+<text x="47" y="442" font-size="20" class="minor">决定如何推进计算；管理运行、步骤、调用和检查点</text>
+<rect x="25" y="472" width="850" height="112" rx="5" class="box"/>
+<text x="47" y="503" font-size="24" class="">L4  能力适配</text>
+<text x="47" y="536" font-size="21" class="">模型适配 / 工具适配 / 宿主桥接 / 错误映射</text>
+<text x="47" y="566" font-size="20" class="minor">决定具体调用方式；管理句柄、协议与外部操作关联</text>
+<rect x="25" y="596" width="850" height="112" rx="5" class="box"/>
+<text x="47" y="627" font-size="24" class="">L5  宿主与外部系统</text>
+<text x="47" y="660" font-size="21" class="">模型服务 / 文件与进程 / 远程服务 / 领域宿主</text>
+<text x="47" y="690" font-size="20" class="minor">确认实际执行与提交事实；拥有正式数据和操作历史</text>
+<text x="30" y="755" font-size="22" class="">跨层支撑（不构成下一执行层）</text>
+<rect x="25" y="773" width="850" height="51" rx="5" class="box"/>
+<text x="47" y="806" font-size="21" class="">持久化与产物存储 / 身份与权限 / 事件与观测 / 可选记忆</text>
+</svg>
