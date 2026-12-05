@@ -1,4 +1,4 @@
-> 2026-11-28从 `D:/ai_cad/projects/steering_wheel/STEP5_REVIEW.md` 迁入。以下保留阶段验证和当时安排；当前执行顺序及完成边界以 [[02_Projects/ai_cad/SOR流程与实现对照]] 为准。相对 `runs/` 路径均以 `D:/ai_cad/` 为根。迁移不提升验证等级。
+> 2026-11-28从 `D:/ai_cad/projects/steering_wheel/STEP5_REVIEW.md` 迁入。以下保留阶段验证和当时安排；当前执行顺序及完成边界以 [[02_Projects/ai_cad/方向盘骨架实施步骤]] 为准。相对 `runs/` 路径均以 `D:/ai_cad/` 为根。迁移不提升验证等级。
 
 # 开关包络、辅助审阅面与查看状态核对
 
